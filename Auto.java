@@ -5,7 +5,7 @@ public class Auto extends Vehiculo{
 
 
     //constructor;
-    public Auto (String marca, String model, int year, int price, int numeroPuertas, String tipoCombustible){
+    public Auto (String marca, String model, int year, double price, int numeroPuertas, String tipoCombustible){
         super(marca,model,year,price);
         this.numeroPuertas=numeroPuertas;
         this.tipoCombustible=tipoCombustible;

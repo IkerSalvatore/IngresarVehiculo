@@ -5,19 +5,21 @@ public class Vehiculo {
     private String marca;
     private String model;
     private int year;
-    private int price;
-    static int totalVehiculos;
+    private double price;
+    static int totalVehiculos = 0;
 
 
     //constructor vacio;
     public Vehiculo(){        
     }
     //constructor con parametros;
-    public Vehiculo(String marca, String model, int year, int price){
+    public Vehiculo(String marca, String model, int year, double price){
         this.marca=marca;
         this.model=model;
         this.year=year;
         this.price=price;
+
+        totalVehiculos++;
     }
     //metodos;
     public void mostrarInfo(){
@@ -25,6 +27,7 @@ public class Vehiculo {
         System.out.println("Model "+this.model);
         System.out.println("Año "+this.year);
         System.out.println("Precio "+this.price);
+
     }
 
     public void encender(){
@@ -32,21 +35,21 @@ public class Vehiculo {
     }
 
     public void aplicarDescuento(){
-        
+        price=price * 0.10;
     }
     
     //sets;
-    public void setMarca(){
+    public void setMarca(String marca){
         this.marca=marca;
     }
 
-    public void setModel(){
+    public void setModel(String model){
         this.model=model;
     }
-    public void setYear(){
+    public void setYear(int year){
         this.year=year;
     }
-    public void setPrice(){
+    public void setPrice(double price){
         this.price=price;
     }
     
@@ -60,7 +63,7 @@ public class Vehiculo {
     public int getYear(){
         return this.year;
     }
-    public int getPrice(){
+    public double getPrice(){
         return this.price;
     }
 
