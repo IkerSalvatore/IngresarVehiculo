@@ -5,7 +5,7 @@ public class Camion extends Vehiculo{
 
 
     //cosntructor;
-    public Camion(String marca, String model, int year, int price, int capacidadCarga, int numeroEjes){
+    public Camion(String marca, String model, int year, double price, int capacidadCarga, int numeroEjes){
         super(marca,model,year,price);
         this.capacidadCarga=capacidadCarga;
         this.numeroEjes=numeroEjes;
@@ -16,7 +16,8 @@ public class Camion extends Vehiculo{
 
     }
     public void mostrarCapacidad(){
-        System.out.println("Capacidad "+this.capacidadCarga);
+        System.out.println("Capacidad de Carga "+this.capacidadCarga);
+        
     }
     
 }

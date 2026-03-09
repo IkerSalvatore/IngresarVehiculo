@@ -4,17 +4,23 @@ public class PedirDatos {
 
     public String pedirString(String mensaje){
         System.out.println(mensaje + "");
-        return leer.nextLine();
+        String num=leer.nextLine();
+
+        return num;
     }
 
     public int pedirInt(String mensaje){
         System.out.println(mensaje + "");
-        return leer.nextInt();
+        int num=leer.nextInt();
+        leer.nextLine();
+        return num;
     }
 
     public double pedirDouble(String mensaje){
         System.out.println(mensaje + "");
-        return leer.nextDouble();
+        double num=leer.nextDouble();
+        leer.nextLine();
+        return num;
     }
 
     

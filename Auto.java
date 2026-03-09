@@ -12,11 +12,11 @@ public class Auto extends Vehiculo{
     }
 
     // metodos;
-    public void tocarClaxo(){
+    public void tocarClaxon(){
         System.out.println("El auto "+ getMarca() + " toca el claxon");
     }
-
     public void mostrarPuertas(){
         System.out.println("Número de puertas "+ this.numeroPuertas);
+        
     }
 }

@@ -36,6 +36,7 @@ public class Vehiculo {
 
     public void aplicarDescuento(){
         price=price * 0.10;
+        System.out.println("Descuento del 10%: "+price);
     }
     
     //sets;
